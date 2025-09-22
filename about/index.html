@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - Sempitecno</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header y Navegación -->
+    <header class="bg-white shadow-md">
+        <nav class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <a href="/" class="flex items-center">
+                    <img src="../assets/images/logo.png" alt="Logo Sempitecno" class="h-10">
+                </a>
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="/" class="py-2 px-3 text-gray-700 hover:text-pink-400">Inicio</a>
+                    <div class="relative dropdown">
+                        <button class="py-2 px-3 text-gray-700 hover:text-pink-400 flex items-center">
+                            Productos <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute bg-white shadow-lg rounded-md mt-2 w-64 dropdown-menu hidden z-10">
+                            <div class="p-4">
+                                <h3 class="font-bold text-pink-500">Para Departamentos de IT</h3>
+                                <a href="../products/zabbix.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Zabbix</a>
+                                <a href="../products/otobo.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Otobo</a>
+                                <a href="../products/glpi.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">GLPI</a>
+                            </div>
+                            <div class="p-4">
+                                <h3 class="font-bold text-pink-500">Para Departamentos de Ventas</h3>
+                                <a href="../products/ai-bots-sales.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Bots con IA</a>
+                                <a href="../products/twenty.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Twenty CRM</a>
+                            </div>
+                            <div class="p-4">
+                                <h3 class="font-bold text-pink-500">Para Servicio al Cliente</h3>
+                                <a href="../products/ai-bots-customer-service.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Bots con IA</a>
+                                <a href="../products/zammad.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Zammad</a>
+                            </div>
+                             <div class="p-4">
+                                <h3 class="font-bold text-pink-500">Para Departamentos de Marketing</h3>
+                                <a href="../products/contact-center.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Contact Center</a>
+                                <a href="../products/voice-bots.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Bots de Voz</a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="../industries/" class="py-2 px-3 text-gray-700 hover:text-pink-400">Industria</a>
+                    <a href="./" class="py-2 px-3 text-gray-700 hover:text-pink-400">Nosotros</a>
+                    <a href="../contact/" class="py-2 px-3 text-gray-700 hover:text-pink-400">Contacto</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido de Nosotros -->
+    <main class="container mx-auto px-6 py-12">
+        <div class="bg-white p-8 rounded-lg shadow-lg">
+            <div class="text-center">
+                <h1 class="text-4xl font-bold text-pink-500 mb-4">Sobre Sempitecno</h1>
+                <p class="text-lg text-gray-700 mb-8 max-w-3xl mx-auto">Somos un equipo de innovadores, tecnólogos y estrategas apasionados por resolver problemas complejos a través de soluciones de código abierto y tecnologías de vanguardia.</p>
+            </div>
+
+            <img src="../assets/images/about_us.png" alt="Nuestro Equipo" class="w-full h-auto rounded-lg mb-12">
+
+            <div class="grid md:grid-cols-2 gap-12 text-gray-700">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">Nuestra Misión</h2>
+                    <p>Empoderar a las empresas de todos los tamaños con herramientas tecnológicas robustas, flexibles y accesibles que impulsen su crecimiento y eficiencia operativa. Creemos en el poder del software de código abierto para democratizar la tecnología y crear un ecosistema más justo y colaborativo.</p>
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">Nuestra Visión</h2>
+                    <p>Ser el socio tecnológico de referencia para empresas que buscan no solo implementar software, sino transformar sus procesos de negocio. Aspiramos a liderar la adopción de soluciones inteligentes y abiertas, creando valor duradero para nuestros clientes y la comunidad.</p>
+                </div>
+            </div>
+
+            <div class="mt-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">Nuestros Valores</h2>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div>
+                        <h3 class="text-xl font-bold text-pink-500 mb-2">Innovación Constante</h3>
+                        <p>Buscamos activamente nuevas formas de resolver los desafíos, explorando tecnologías emergentes y mejorando continuamente nuestras implementaciones.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-pink-500 mb-2">Compromiso con el Cliente</h3>
+                        <p>El éxito de nuestros clientes es nuestro éxito. Trabajamos en estrecha colaboración para entender sus necesidades y superar sus expectativas.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-pink-500 mb-2">Comunidad y Código Abierto</h3>
+                        <p>Apoyamos y contribuimos a las comunidades de software de código abierto, creyendo firmemente en la colaboración y el conocimiento compartido.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white shadow-md mt-auto">
+        <div class="container mx-auto px-6 py-4 text-center text-gray-600">
+            <p>&copy; 2025 Sempitecno. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

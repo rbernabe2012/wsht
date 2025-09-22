@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soluciones para Telecomunicaciones - Sempitecno</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header y Navegación -->
+    <header class="bg-white shadow-md">
+        <nav class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <a href="/" class="flex items-center">
+                    <img src="../assets/images/logo.png" alt="Logo Sempitecno" class="h-10">
+                </a>
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="/" class="py-2 px-3 text-gray-700 hover:text-pink-400">Inicio</a>
+                    <div class="relative dropdown">
+                        <button class="py-2 px-3 text-gray-700 hover:text-pink-400 flex items-center">
+                            Productos <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute bg-white shadow-lg rounded-md mt-2 w-64 dropdown-menu hidden z-10">
+                             <div class="p-4">
+                                <h3 class="font-bold text-pink-500">Para Departamentos de IT</h3>
+                                <a href="../products/zabbix.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Zabbix</a>
+                                <a href="../products/otobo.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Otobo</a>
+                                <a href="../products/glpi.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">GLPI</a>
+                            </div>
+                            <div class="p-4">
+                                <h3 class="font-bold text-pink-500">Para Departamentos de Ventas</h3>
+                                <a href="../products/ai-bots-sales.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Bots con IA</a>
+                                <a href="../products/twenty.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Twenty CRM</a>
+                            </div>
+                            <div class="p-4">
+                                <h3 class="font-bold text-pink-500">Para Servicio al Cliente</h3>
+                                <a href="../products/ai-bots-customer-service.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Bots con IA</a>
+                                <a href="../products/zammad.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Zammad</a>
+                            </div>
+                             <div class="p-4">
+                                <h3 class="font-bold text-pink-500">Para Departamentos de Marketing</h3>
+                                <a href="../products/contact-center.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Contact Center</a>
+                                <a href="../products/voice-bots.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-pink-50">Bots de Voz</a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="./" class="py-2 px-3 text-gray-700 hover:text-pink-400">Industria</a>
+                    <a href="../about/" class="py-2 px-3 text-gray-700 hover:text-pink-400">Nosotros</a>
+                    <a href="../contact/" class="py-2 px-3 text-gray-700 hover:text-pink-400">Contacto</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido de la Industria -->
+    <main class="container mx-auto px-6 py-12">
+        <div class="bg-white p-8 rounded-lg shadow-lg">
+            <a href="./" class="text-pink-500 hover:text-pink-700 mb-4 inline-block">&larr; Volver a Industrias</a>
+            <h1 class="text-4xl font-bold text-pink-500 mb-4">Aplicaciones para Telecomunicaciones</h1>
+            <img src="../assets/images/industry_telecom.png" alt="Imagen del Sector Telecomunicaciones" class="w-full h-auto rounded-lg mb-6">
+
+            <p class="text-lg text-gray-700 mb-8">
+                El sector de las telecomunicaciones exige la máxima disponibilidad y una gestión de clientes a gran escala. Proveemos herramientas para el monitoreo exhaustivo de la red, la automatización del soporte técnico y la gestión eficiente de la infraestructura física y lógica.
+            </p>
+
+            <div class="space-y-8">
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">Monitoreo de Red de Extremo a Extremo con Zabbix</h2>
+                    <p class="text-gray-700">Supervise todos los componentes de su red, desde la fibra óptica y las radiobases (BTS) hasta los servidores de core y los servicios de valor agregado. Detecte cuellos de botella y degradación del servicio antes de que afecte a sus clientes.</p>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">Gestión de Soporte a Gran Escala con Contact Center y Bots</h2>
+                    <p class="text-gray-700">Implemente un contact center para gestionar el alto volumen de llamadas de soporte técnico y ventas. Utilice Voice Bots para automatizar la notificación de caídas de servicio en zonas específicas o para verificar la identidad de los clientes.</p>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">Ticketing para Incidencias de Red con Zammad</h2>
+                    <p class="text-gray-700">Use un sistema de ticketing robusto para gestionar las incidencias de red reportadas por clientes o detectadas por su NOC. Centralice la comunicación y asegure el cumplimiento de los SLAs de resolución.</p>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">Inventario de Infraestructura de Red con GLPI</h2>
+                    <p class="text-gray-700">Mantenga un inventario preciso de todos los activos de su red, como routers, switches, OLTs y servidores. Asocie contratos de mantenimiento y gestione el ciclo de vida de equipos críticos para la operación.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white shadow-md mt-auto">
+        <div class="container mx-auto px-6 py-4 text-center text-gray-600">
+            <p>&copy; 2025 Sempitecno. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
